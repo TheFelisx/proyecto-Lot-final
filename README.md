@@ -16,8 +16,7 @@ Aplicación Android que se conecta por Bluetooth a una maqueta con Arduino Uno p
 ## Cómo ejecutarla
 
 1. Clonar el repositorio y abrirlo en Android Studio.
-2. Copiar el archivo `google-services.json` del proyecto de Firebase en la carpeta `app/`. No se incluye aquí porque el repositorio es público, y sin él la app no compila.
-3. Ejecutar en un teléfono con Android 7.0 o superior y Bluetooth.
+2. Ejecutar en un teléfono con Android 7.0 o superior y Bluetooth.
 
 ## Dónde está cada cosa
 

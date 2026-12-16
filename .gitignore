@@ -13,6 +13,3 @@
 .externalNativeBuild
 .cxx
 local.properties
-
-# Datos de Firebase: se agrega a mano en app/ (ver README)
-/app/google-services.json
